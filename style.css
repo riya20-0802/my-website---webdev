@@ -2,15 +2,15 @@
    1. PASTEL BLUE COQUETTE PALETTE & VARIABLES
    ========================================================= */
 :root {
-    --bg-sky: #eef6fc;
+    --bg-sky: #c9d7ff;
     --grid-line: #dfeef9;
-    --card-bg: #ffffff;
+    --card-bg: #013654;
     --cream-accent: #f8fbfe;
     --pastel-blue: #b8daf5;
     --soft-periwinkle: #8ab8e6;
-    --deep-slate: #33475b;
+    --deep-slate: #bedaff;
     --muted-text: #5d7285;
-    --accent-navy: #4a76a8;
+    --accent-navy: #020e1b;
 }
 
 body {
@@ -77,7 +77,7 @@ h1 {
 .subtitle {
     font-family: 'Playfair Display', serif;
     font-style: italic;
-    color: var(--accent-navy);
+    color: var(--cream-accent);
     font-size: 17px;
     margin: 0;
 }
@@ -117,7 +117,7 @@ h2 {
 }
 
 p {
-    color: var(--muted-text);
+    color: var(--cream-accent);
     font-size: 15.5px;
     margin: 0 0 14px 0;
 }
@@ -142,14 +142,14 @@ p {
     font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: var(--accent-navy);
+    color: var(--soft-periwinkle);
     font-weight: 600;
     margin-bottom: 4px;
 }
 
 .about-pill p {
     margin: 0;
-    color: var(--deep-slate);
+    color: var(--accent-navy);
     font-size: 14.5px;
 }
 
@@ -166,14 +166,14 @@ p {
 .hobby-list li {
     background-color: var(--cream-accent);
     border-left: 3px solid var(--soft-periwinkle);
-    padding: 14px 18px;
-    border-radius: 0 12px 12px 0;
+    padding: 18px 22px;
+    border-radius: 0 10px 10px 0;
     font-size: 15px;
     color: var(--muted-text);
 }
 
 .hobby-list strong {
-    color: var(--deep-slate);
+    color: var(--soft-periwinkle);
     font-weight: 600;
 }
 
@@ -222,7 +222,7 @@ p {
     font-family: 'Playfair Display', serif;
     font-style: italic;
     font-size: 14px;
-    color: var(--deep-slate);
+    color: var(--soft-periwinkle);
     margin: 10px 0 0 0;
 }
 
