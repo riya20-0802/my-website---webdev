@@ -1,0 +1,238 @@
+/* =========================================================
+   1. PASTEL BLUE COQUETTE PALETTE & VARIABLES
+   ========================================================= */
+:root {
+    --bg-sky: #eef6fc;
+    --grid-line: #dfeef9;
+    --card-bg: #ffffff;
+    --cream-accent: #f8fbfe;
+    --pastel-blue: #b8daf5;
+    --soft-periwinkle: #8ab8e6;
+    --deep-slate: #33475b;
+    --muted-text: #5d7285;
+    --accent-navy: #4a76a8;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-sky);
+    background-image: 
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: var(--deep-slate);
+    margin: 0;
+    padding: 40px 16px 60px 16px;
+    display: flex;
+    justify-content: center;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   2. MAIN CONTAINER & HEADER
+   ========================================================= */
+.main-wrapper {
+    width: 100%;
+    max-width: 780px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+header {
+    background-color: var(--card-bg);
+    border: 1.5px solid var(--pastel-blue);
+    border-radius: 24px;
+    padding: 45px 30px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 12px 30px rgba(138, 184, 230, 0.14);
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px dashed var(--pastel-blue);
+    border-radius: 18px;
+    pointer-events: none;
+}
+
+.ribbon-divider {
+    color: var(--soft-periwinkle);
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--deep-slate);
+    margin: 6px 0;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: var(--accent-navy);
+    font-size: 17px;
+    margin: 0;
+}
+
+/* =========================================================
+   3. CONTENT SECTIONS
+   ========================================================= */
+section {
+    background-color: var(--card-bg);
+    border: 1px solid var(--pastel-blue);
+    border-radius: 22px;
+    padding: 32px 36px;
+    box-shadow: 0 8px 24px rgba(138, 184, 230, 0.1);
+}
+
+.section-tag {
+    display: inline-block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    color: var(--accent-navy);
+    background-color: var(--bg-sky);
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 500;
+    color: var(--deep-slate);
+    margin: 0 0 14px 0;
+    border-bottom: 1px solid var(--grid-line);
+    padding-bottom: 10px;
+}
+
+p {
+    color: var(--muted-text);
+    font-size: 15.5px;
+    margin: 0 0 14px 0;
+}
+
+/* About Me Grid */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.about-pill {
+    background-color: var(--cream-accent);
+    border: 1px solid var(--grid-line);
+    border-radius: 14px;
+    padding: 14px 18px;
+}
+
+.about-pill span {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent-navy);
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.about-pill p {
+    margin: 0;
+    color: var(--deep-slate);
+    font-size: 14.5px;
+}
+
+/* Hobby List */
+.hobby-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hobby-list li {
+    background-color: var(--cream-accent);
+    border-left: 3px solid var(--soft-periwinkle);
+    padding: 14px 18px;
+    border-radius: 0 12px 12px 0;
+    font-size: 15px;
+    color: var(--muted-text);
+}
+
+.hobby-list strong {
+    color: var(--deep-slate);
+    font-weight: 600;
+}
+
+/* =========================================================
+   4. POLAROID DIGITAL GARDEN COLLAGE
+   ========================================================= */
+.collage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.polaroid {
+    background-color: #ffffff;
+    padding: 10px 10px 16px 10px;
+    border: 1px solid var(--grid-line);
+    border-radius: 6px;
+    box-shadow: 0 6px 16px rgba(51, 71, 91, 0.06);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.polaroid:nth-child(odd) {
+    transform: rotate(-1.5deg);
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) translateY(-4px);
+    box-shadow: 0 10px 22px rgba(138, 184, 230, 0.25);
+}
+
+.polaroid img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 3px;
+    display: block;
+}
+
+.polaroid p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--deep-slate);
+    margin: 10px 0 0 0;
+}
+
+/* =========================================================
+   5. FOOTER
+   ========================================================= */
+footer {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13.5px;
+    color: var(--accent-navy);
+    letter-spacing: 0.5px;
+}
